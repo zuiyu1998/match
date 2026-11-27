@@ -1,0 +1,63 @@
+name = "match"
+version = "0.1.0"
+created_with = "r1-alpha8"
+main_scene = "scenes/main.bsn"
+
+[window]
+width = 1280
+height = 720
+resizable = true
+mode = "Windowed"
+vsync = true
+
+[viewport]
+width = 1280
+height = 720
+stretch_mode = "disabled"
+aspect_mode = "keep"
+
+[rendering_2d]
+image_filter = "nearest"
+
+[rendering]
+mode = "auto"
+graphics_quality = "Medium"
+render_scale = 1.0
+virtual_geometry = true
+virtual_geometry_budget_mb = 512
+
+[[audio.buses]]
+key = "Master"
+volume = 1.0
+color = [
+    200,
+    200,
+    205,
+]
+
+[[audio.buses]]
+key = "Sfx"
+volume = 1.0
+color = [
+    228,
+    132,
+    52,
+]
+
+[[audio.buses]]
+key = "Music"
+volume = 1.0
+color = [
+    75,
+    162,
+    220,
+]
+
+[[audio.buses]]
+key = "Ambient"
+volume = 1.0
+color = [
+    48,
+    196,
+    140,
+]

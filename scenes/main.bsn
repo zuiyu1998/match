@@ -1,0 +1,35 @@
+// renzora interim bsn v1
+
+// sprite
+entity 4294964454 {
+    bevy_transform::components::global_transform::GlobalTransform: ((1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0)),
+    bevy_transform::components::transform::Transform: (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+    bevy_camera::visibility::Visibility: Inherited,
+    bevy_sprite::sprite::Sprite: (image:Uuid("97128bb1-2588-480b-bdc6-87b4adbec477"),texture_atlas:None,color:Srgba((red:0.5,green:0.7,blue:1.0,alpha:1.0)),flip_x:false,flip_y:false,custom_size:Some((100.0,100.0)),rect:None,image_mode:Auto,alpha_mode:Blend),
+    bevy_sprite::sprite::Anchor: ((0.0,0.0)),
+    bevy_ecs::name::Name: "sprite",
+    renzora::core::components::SpriteImagePath: (""),
+    renzora::core::components::SpriteCustomSize: ((100.0,100.0)),
+    renzora::core::components::HierarchyOrder: (1),
+    renzora::core::components::SceneEntityId: (16283597315778250126),
+}
+
+// camera_2d
+entity 4294964455 {
+    bevy_transform::components::global_transform::GlobalTransform: ((1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0)),
+    bevy_transform::components::transform::Transform: (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+    bevy_camera::visibility::Visibility: Inherited,
+    bevy_camera::primitives::Frustum: ((half_spaces:((normal_d:(1.0,0.0,0.0,0.0)),(normal_d:(-1.0,0.0,0.0,1600.0)),(normal_d:(0.0,1.0,0.0,900.0)),(normal_d:(0.0,-1.0,0.0,0.0)),(normal_d:(0.0,0.0,1.0,2999.9998)),(normal_d:(0.0,0.0,1.0,1000.0))))),
+    bevy_camera::visibility::VisibleEntities: (),
+    bevy_camera::camera::RenderTarget: Window(Primary),
+    bevy_render::view::Msaa: Sample4,
+    bevy_camera::projection::Projection: Orthographic((near:-1000.0,far:1000.0,viewport_origin:(0.0,1.0),scaling_mode:WindowSize,scale:1.0,area:(min:(-0.0,-900.0),max:(1600.0,0.0)))),
+    bevy_camera::components::Camera2d: (),
+    bevy_render::view::DebandDither: Disabled,
+    bevy_render::view::Tonemapping: Linear,
+    bevy_ecs::name::Name: "camera_2d",
+    renzora::core::components::SceneCamera: (),
+    renzora::core::components::DefaultCamera: (),
+    renzora::core::components::HierarchyOrder: (0),
+    renzora::core::components::SceneEntityId: (14957908535952482946),
+}
